@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/Admin/IdeaProjects/Naukri_Project/src/test/java/com/runner/NaukriRunner.java">
+        <classes>
+            <class name="com.runner.NaukriRunner">
+                <methods>
+                    <include name="naukriValidLogin"/>
+                    <include name="validProfileUpdate"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
